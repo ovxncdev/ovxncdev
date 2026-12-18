@@ -2,7 +2,7 @@
 
 **Software Engineer | AI/ML Developer | Building RiseWork**
 
-MSc Applied Computing @ Wilfrid Laurier University | Graduating Mar 2027
+MSc Applied Computing @ Wilfrid Laurier University | 2027
 
 ---
 
@@ -15,7 +15,7 @@ MSc Applied Computing @ Wilfrid Laurier University | Graduating Mar 2027
 - 🔥 Streak tracking & gamified progression
 - 🤖 AI-powered resume optimization
 - 👥 Leading team of 5 developers
-- 📅 Launching beta March 2026
+- 📅 Launching beta March 2027
 
 **Tech Stack:** React Native • TypeScript • Firebase • OpenAI API
 
