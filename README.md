@@ -24,7 +24,6 @@ MSc Applied Computing @ Wilfrid Laurier University | Graduating Mar 2027
 ## 💼 Looking For
 
 **Full-time Software Engineering roles starting January 2027**
-- PGWP eligible (no sponsorship needed)
 - Focus: AI/ML, Full-stack, Mobile Development
 
 **[📄 View My CV/Resume](https://ridwan.risework.app)** ← Click here
